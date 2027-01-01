@@ -1,0 +1,62 @@
+[
+  {
+    "Author": "drywater15",
+    "Name": "Venue Admin Tablet",
+    "InternalName": "VenueAdmin",
+    "AssemblyVersion": "0.17.2.0",
+    "Punchline": "Venue NPC customization for RP purposes.",
+    "Description": "Venue NPC customization for RP purposes. Repurposing for personal usage is fine, but please ensure the inclusion of others so every possible person can enjoy themselves. Please do not repost.",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "venue",
+      "npc",
+      "roleplay"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "AcceptsFeedback": false,
+    "RepoUrl": "https://github.com/drywater15/VenueNPCs",
+    "TestingAssemblyVersion": "0.17.2.0",
+    "TestingDalamudApiLevel": 15,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadCount": 0,
+    "LastUpdate": "1798775920",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/drywater15/VenueNPCs/main/plugins/VenueAdmin.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/drywater15/VenueNPCs/main/plugins/VenueAdmin.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/drywater15/VenueNPCs/main/plugins/VenueAdmin.zip"
+  },
+  {
+    "Author": "drywater15",
+    "Name": "Venue Guest Tablet",
+    "InternalName": "VenueGuest",
+    "AssemblyVersion": "0.17.2.0",
+    "Punchline": "Sub-tablet required to view Venue NPCs.",
+    "Description": "Sub-tablet required to view Venue NPCs.",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "venue",
+      "npc",
+      "roleplay"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "AcceptsFeedback": false,
+    "RepoUrl": "https://github.com/drywater15/VenueNPCs",
+    "TestingAssemblyVersion": "0.17.2.0",
+    "TestingDalamudApiLevel": 15,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadCount": 0,
+    "LastUpdate": "1798775920",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/drywater15/VenueNPCs/main/plugins/VenueGuest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/drywater15/VenueNPCs/main/plugins/VenueGuest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/drywater15/VenueNPCs/main/plugins/VenueGuest.zip"
+  }
+]

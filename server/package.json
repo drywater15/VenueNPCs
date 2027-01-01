@@ -1,0 +1,12 @@
+{
+  "name": "venue-tablet",
+  "private": true,
+  "type": "module",
+  "scripts": { "deploy": "wrangler deploy", "dev": "wrangler dev" },
+  "devDependencies": { "wrangler": "^4.0.0" },
+  "cloudflare": {
+    "bindings": {
+      "OWNER": { "description": "Paste your **owner code** here. In the Venue Admin Tablet: `Share` > `Server` > `Copy owner code`. It is not secret." }
+    }
+  }
+}
